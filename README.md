@@ -8,6 +8,13 @@
 ![Plotly](https://img.shields.io/badge/Plotly-5.x-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 ![scikit--learn](https://img.shields.io/badge/scikit--learn-1.x-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-100%20passing-brightgreen?style=flat-square)
+[![Streamlit](https://img.shields.io/badge/Deployed_on-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://ai-business-intelligence-analyst-3j4l3qckyhalemccxr5azd.streamlit.app/)
+
+## 🚀 Live Demo
+
+[🚀 Launch the Live Application](https://ai-business-intelligence-analyst-3j4l3qckyhalemccxr5azd.streamlit.app/)
+
+> Upload a CSV dataset and explore interactive business analytics, customer intelligence, sales forecasting, SQL insights, data quality analysis, and AI-powered business recommendations.
 
 ---
 
