@@ -1,0 +1,79 @@
+Order ID,Order Date,Customer ID,Product Name,Category,Sales,Quantity,Profit,Region,State,City,Segment,Discount
+ORD-001,2024-01-05,CUST-1001,Wireless Mouse,Electronics,29.99,2,9.99,North,New York,New York City,Consumer,0.10
+ORD-002,2024-01-12,CUST-1002,Ergonomic Keyboard,Electronics,89.50,1,22.50,North,New York,New York City,Corporate,0.05
+ORD-003,2024-01-18,CUST-1003,Office Chair,Furniture,249.99,1,50.00,South,Florida,Miami,Home Office,0.15
+ORD-004,2024-01-25,CUST-1001,Monitor Stand,Electronics,45.00,3,15.00,North,New York,New York City,Consumer,0.00
+ORD-005,2024-02-03,CUST-1004,Standing Desk,Furniture,599.99,1,120.00,West,California,Los Angeles,Corporate,0.10
+ORD-006,2024-02-10,CUST-1005,Wireless Mouse,Electronics,29.99,5,49.95,Midwest,Illinois,Chicago,Consumer,0.20
+ORD-007,2024-02-17,CUST-1006,Desk Lamp,Electronics,34.99,2,10.00,South,Texas,Houston,Home Office,0.00
+ORD-008,2024-02-24,CUST-1007,Filing Cabinet,Furniture,179.99,1,35.00,North,Ohio,Columbus,Corporate,0.05
+ORD-009,2024-03-02,CUST-1008,Headphones,Electronics,149.99,1,45.00,West,Washington,Seattle,Consumer,0.10
+ORD-010,2024-03-09,CUST-1009,Ergonomic Keyboard,Electronics,89.50,2,45.00,South,Florida,Miami,Consumer,0.00
+ORD-011,2024-03-16,CUST-1010,Webcam Pro,Electronics,79.99,1,25.00,Midwest,Illinois,Chicago,Corporate,0.15
+ORD-012,2024-03-23,CUST-1001,USB Hub,Electronics,24.99,4,10.00,North,New York,New York City,Consumer,0.00
+ORD-013,2024-03-30,CUST-1011,Office Chair,Furniture,249.99,1,50.00,West,California,Los Angeles,Home Office,0.10
+ORD-014,2024-04-06,CUST-1012,Monitor Stand,Electronics,45.00,2,15.00,South,Texas,Houston,Consumer,0.05
+ORD-015,2024-04-13,CUST-1013,Standing Desk,Furniture,599.99,1,120.00,North,Michigan,Detroit,Corporate,0.00
+ORD-016,2024-04-20,CUST-1014,Wireless Mouse,Electronics,29.99,3,14.97,Midwest,Ohio,Columbus,Consumer,0.10
+ORD-017,2024-04-27,CUST-1015,Desk Lamp,Electronics,34.99,1,10.00,West,Washington,Seattle,Home Office,0.00
+ORD-018,2024-05-04,CUST-1016,Headphones,Electronics,149.99,2,90.00,North,New York,New York City,Consumer,0.15
+ORD-019,2024-05-11,CUST-1017,Filing Cabinet,Furniture,179.99,1,35.00,South,Florida,Miami,Corporate,0.10
+ORD-020,2024-05-18,CUST-1018,Ergonomic Keyboard,Electronics,89.50,1,22.50,West,California,Los Angeles,Consumer,0.00
+ORD-021,2024-05-25,CUST-1019,Webcam Pro,Electronics,79.99,3,75.00,Midwest,Illinois,Chicago,Home Office,0.05
+ORD-022,2024-06-01,CUST-1020,USB Hub,Electronics,24.99,2,10.00,South,Texas,Houston,Consumer,0.00
+ORD-023,2024-06-08,CUST-1021,Office Chair,Furniture,249.99,1,50.00,North,Michigan,Detroit,Home Office,0.20
+ORD-024,2024-06-15,CUST-1022,Monitor Stand,Electronics,45.00,1,15.00,West,Washington,Seattle,Consumer,0.10
+ORD-025,2024-06-22,CUST-1023,Standing Desk,Furniture,599.99,1,120.00,North,New York,New York City,Corporate,0.00
+ORD-026,2024-06-29,CUST-1024,Wireless Mouse,Electronics,29.99,4,19.96,South,Florida,Miami,Consumer,0.15
+ORD-027,2024-07-06,CUST-1025,Desk Lamp,Electronics,34.99,2,20.00,Midwest,Ohio,Columbus,Home Office,0.00
+ORD-028,2024-07-13,CUST-1026,Headphones,Electronics,149.99,1,45.00,West,California,Los Angeles,Consumer,0.10
+ORD-029,2024-07-20,CUST-1027,Filing Cabinet,Furniture,179.99,2,70.00,North,New York,New York City,Corporate,0.05
+ORD-030,2024-07-27,CUST-1028,Ergonomic Keyboard,Electronics,89.50,1,22.50,South,Texas,Houston,Consumer,0.00
+ORD-031,2024-08-03,CUST-1029,Webcam Pro,Electronics,79.99,1,25.00,Midwest,Illinois,Chicago,Consumer,0.10
+ORD-032,2024-08-10,CUST-1030,USB Hub,Electronics,24.99,3,15.00,West,Washington,Seattle,Home Office,0.00
+ORD-033,2024-08-17,CUST-1031,Office Chair,Furniture,249.99,1,50.00,North,Michigan,Detroit,Corporate,0.15
+ORD-034,2024-08-24,CUST-1032,Monitor Stand,Electronics,45.00,2,30.00,South,Florida,Miami,Consumer,0.05
+ORD-035,2024-08-31,CUST-1033,Standing Desk,Furniture,599.99,1,120.00,West,California,Los Angeles,Home Office,0.00
+ORD-036,2024-09-07,CUST-1034,Wireless Mouse,Electronics,29.99,2,9.99,North,New York,New York City,Consumer,0.10
+ORD-037,2024-09-14,CUST-1035,Desk Lamp,Electronics,34.99,1,10.00,South,Texas,Houston,Home Office,0.00
+ORD-038,2024-09-21,CUST-1036,Headphones,Electronics,149.99,3,135.00,Midwest,Ohio,Columbus,Consumer,0.20
+ORD-039,2024-09-28,CUST-1037,Filing Cabinet,Furniture,179.99,1,35.00,West,Washington,Seattle,Corporate,0.10
+ORD-040,2024-10-05,CUST-1038,Ergonomic Keyboard,Electronics,89.50,2,45.00,North,Michigan,Detroit,Consumer,0.00
+ORD-041,2024-10-12,CUST-1039,Webcam Pro,Electronics,79.99,1,25.00,South,Florida,Miami,Home Office,0.05
+ORD-042,2024-10-19,CUST-1040,USB Hub,Electronics,24.99,1,5.00,West,California,Los Angeles,Consumer,0.00
+ORD-043,2024-10-26,CUST-1041,Office Chair,Furniture,249.99,1,50.00,Midwest,Illinois,Chicago,Corporate,0.10
+ORD-044,2024-11-02,CUST-1042,Monitor Stand,Electronics,45.00,3,45.00,North,New York,New York City,Consumer,0.15
+ORD-045,2024-11-09,CUST-1043,Standing Desk,Furniture,599.99,1,120.00,South,Texas,Houston,Corporate,0.00
+ORD-046,2024-11-16,CUST-1044,Wireless Mouse,Electronics,29.99,5,49.95,West,Washington,Seattle,Consumer,0.10
+ORD-047,2024-11-23,CUST-1045,Desk Lamp,Electronics,34.99,2,20.00,North,Ohio,Columbus,Home Office,0.00
+ORD-048,2024-11-30,CUST-1046,Headphones,Electronics,149.99,1,45.00,South,Florida,Miami,Consumer,0.05
+ORD-049,2024-12-07,CUST-1047,Filing Cabinet,Furniture,179.99,1,35.00,Midwest,Illinois,Chicago,Corporate,0.10
+ORD-050,2024-12-14,CUST-1048,Ergonomic Keyboard,Electronics,89.50,2,45.00,West,California,Los Angeles,Consumer,0.00
+ORD-051,2024-12-21,CUST-1049,Webcam Pro,Electronics,79.99,1,25.00,North,Michigan,Detroit,Home Office,0.15
+ORD-052,2024-12-28,CUST-1050,USB Hub,Electronics,24.99,4,20.00,North,New York,New York City,Consumer,0.00
+ORD-053,2025-01-04,CUST-1051,Office Chair,Furniture,249.99,1,50.00,South,Texas,Houston,Home Office,0.10
+ORD-054,2025-01-11,CUST-1052,Monitor Stand,Electronics,45.00,1,15.00,West,Washington,Seattle,Consumer,0.00
+ORD-055,2025-01-18,CUST-1053,Standing Desk,Furniture,599.99,1,120.00,Midwest,Ohio,Columbus,Corporate,0.05
+ORD-056,2025-01-25,CUST-1054,Wireless Mouse,Electronics,29.99,3,14.97,South,Florida,Miami,Consumer,0.10
+ORD-057,2025-02-01,CUST-1055,Desk Lamp,Electronics,34.99,1,10.00,North,Michigan,Detroit,Home Office,0.00
+ORD-058,2025-02-08,CUST-1056,Headphones,Electronics,149.99,2,90.00,West,California,Los Angeles,Consumer,0.15
+ORD-059,2025-02-15,CUST-1057,Filing Cabinet,Furniture,179.99,1,35.00,North,New York,New York City,Corporate,0.00
+ORD-060,2025-02-22,CUST-1058,Ergonomic Keyboard,Electronics,89.50,1,22.50,Midwest,Illinois,Chicago,Consumer,0.10
+ORD-061,2025-03-01,CUST-1059,Webcam Pro,Electronics,79.99,2,50.00,South,Texas,Houston,Home Office,0.00
+ORD-062,2025-03-08,CUST-1060,USB Hub,Electronics,24.99,1,5.00,West,Washington,Seattle,Consumer,0.05
+ORD-063,2025-03-15,CUST-1001,Office Chair,Furniture,249.99,1,50.00,North,New York,New York City,Consumer,0.10
+ORD-064,2025-03-22,CUST-1002,Monitor Stand,Electronics,45.00,2,30.00,North,New York,New York City,Corporate,0.00
+ORD-065,2025-03-29,CUST-1003,Standing Desk,Furniture,599.99,1,120.00,South,Florida,Miami,Home Office,0.15
+ORD-066,2025-04-05,CUST-1004,Wireless Mouse,Electronics,29.99,4,19.96,West,California,Los Angeles,Corporate,0.00
+ORD-067,2025-04-12,CUST-1005,Desk Lamp,Electronics,34.99,1,10.00,Midwest,Illinois,Chicago,Consumer,0.10
+ORD-068,2025-04-19,CUST-1006,Headphones,Electronics,149.99,1,45.00,South,Texas,Houston,Consumer,0.00
+ORD-069,2025-04-26,CUST-1007,Filing Cabinet,Furniture,179.99,2,70.00,North,Ohio,Columbus,Corporate,0.05
+ORD-070,2025-05-03,CUST-1008,Ergonomic Keyboard,Electronics,89.50,1,22.50,West,Washington,Seattle,Consumer,0.10
+ORD-071,2025-05-10,CUST-1009,Webcam Pro,Electronics,79.99,1,25.00,South,Florida,Miami,Home Office,0.00
+ORD-072,2025-05-17,CUST-1010,USB Hub,Electronics,24.99,3,15.00,North,Michigan,Detroit,Consumer,0.15
+ORD-073,2025-05-24,CUST-1011,Office Chair,Furniture,249.99,1,50.00,Midwest,Ohio,Columbus,Corporate,0.00
+ORD-074,2025-05-31,CUST-1012,Monitor Stand,Electronics,45.00,1,15.00,West,California,Los Angeles,Consumer,0.10
+ORD-075,2025-06-07,CUST-1013,Standing Desk,Furniture,599.99,1,120.00,North,New York,New York City,Home Office,0.00
+ORD-076,2025-06-14,CUST-1014,Wireless Mouse,Electronics,29.99,2,9.99,South,Texas,Houston,Consumer,0.05
+ORD-077,2025-06-21,CUST-1015,Desk Lamp,Electronics,34.99,1,10.00,Midwest,Illinois,Chicago,Home Office,0.00
+ORD-078,2025-06-28,CUST-1016,Headphones,Electronics,149.99,1,45.00,North,Michigan,Detroit,Consumer,0.10
